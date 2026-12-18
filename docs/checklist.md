@@ -1,0 +1,13 @@
+# Development checklist
+- [x] 01 Inspect toolchain, existing repository and all Stitch references
+- [x] 02 Initialize project, dependencies and Android configuration
+- [x] 03 Model calendar and money rules, schema, migrations and repositories
+- [x] 04 Material themes, shared controls and routing
+- [x] 05 Onboarding, dashboard, entry and history
+- [x] 06 Search, filters, categories and expense details
+- [x] 07 Reports, analytics and budgets
+- [x] 08 Bills, reminders and notifications
+- [x] 09 Portability, settings and security
+- [x] 10 Responsive and accessibility review
+- [x] 11 Automated tests, Android exercise and fixes
+- [x] 12 Builds, docs and delivery
